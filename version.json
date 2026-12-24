@@ -1,0 +1,13 @@
+{
+  "app": "Easy Q Bank",
+  "version": "2.0.0",
+  "release_date": "24/12/2026",
+  "download_url": "https://github.com/CongThanh024/EasyQBank-Updates/releases/download/v2.0.0/EasyQBank_Setup_v2.0.0.exe",
+  "sha256": "4a8080b52cc5e03bdf6364560e02e453fbeb630e2c650365243b6eb300d64221",
+  "size_mb": 92.69,
+  "notes": [
+    "Phát hành Easy Q Bank v2.0.0 — Tích hợp Easy Q Choice (EQC).",
+    "Đồng bộ bản quyền Online & tự động cập nhật phiên bản mới qua GitHub Releases.",
+    "Hỗ trợ giao diện độc lập cho Bản Tiêu chuẩn và Bản PRO."
+  ]
+}
